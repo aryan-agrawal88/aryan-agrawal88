@@ -4,15 +4,15 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineer+%7C+Full+Stack+Developer;Building+with+React+%26+Django;Generative+AI+%26+LLM+Builder;Cybersecurity+%26+CTF+Player;Ship+it.+Break+it.+Make+it+better.)](https://github.com/aryanbindal89)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineer+%7C+Full+Stack+Developer;Building+with+React+%26+Django;Generative+AI+%26+LLM+Builder;Cybersecurity+%26+CTF+Player;Ship+it.+Break+it.+Make+it+better.)](https://github.com/aryan-agrawal88)
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=aryanbindal89&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/aryanbindal89)
+[![Profile Views](https://komarev.com/ghpvc/?username=aryan-agrawal88&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/aryan-agrawal88)
 &nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/aryanbindal89?label=Followers&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryanbindal89?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/?label=Followers&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryan-agrawal88?tab=followers)
 &nbsp;
-[![GitHub stars](https://img.shields.io/github/stars/aryanbindal89?label=Total%20Stars&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryanbindal89)
+[![GitHub stars](https://img.shields.io/github/stars/aryan-agrawal88?label=Total%20Stars&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryan-agrawal88)
 
 </div>
 
@@ -100,12 +100,12 @@ aryan = Developer(
 
 <div align="center">
 
-<a href="https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Coading-Enviroment-Aryan-IDE&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=12" />
+<a href="https://github.com/aryan-agrawal88/Coading-Enviroment-Aryan-IDE">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan-agrawal88&repo=Coading-Enviroment-Aryan-IDE&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=12" />
 </a>
 &nbsp;
-<a href="https://github.com/aryanbindal89/Aryan-s-Portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Aryan-s-Portfolio&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=12" />
+<a href="https://github.com/aryan-agrawal88/Aryan-s-Portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan-agrawal88&repo=Aryan-s-Portfolio&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=12" />
 </a>
 
 </div>
@@ -114,15 +114,15 @@ aryan = Developer(
 
 | 🌟 Project | 💡 What it does | 🛠 Stack |
 |:--|:--|:--|
-| [💻 Aryan IDE](https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE) | AI-powered desktop coding environment | JavaScript · AI |
-| [🌐 Portfolio](https://github.com/aryanbindal89/Aryan-s-Portfolio) | Interactive developer portfolio | React |
-| [🏪 SmallBiz AI](https://github.com/aryanbindal89/SmallBiz-AI) | AI assistant for small business owners | Python · Gen AI |
-| [💬 AIChat](https://github.com/aryanbindal89/AIChat) | Conversational AI chat application | LLMs |
-| [☁️ CloudFire](https://github.com/aryanbindal89/CloudFire) | Cloud-based web project | Web |
-| [🤝 SkillShare](https://github.com/aryanbindal89/skill-share) | Platform for sharing and learning skills | Web |
-| [📦 Order Tracking](https://github.com/aryanbindal89/Order_Traking_System) | Real-time order tracking, built at a hackathon | TypeScript |
-| [📝 Meeting Summariser](https://github.com/aryanbindal89/Instant_Meeting_Summariser) | Instant summaries of meeting content | HTML · JS |
-| [🎁 Gifted Moments](https://github.com/aryanbindal89/GiftShop-Website) | Responsive gift store website | HTML · CSS · JS |
+| [💻 Aryan IDE](https://github.com/aryan-agrawal88/Coading-Enviroment-Aryan-IDE) | AI-powered desktop coding environment | JavaScript · AI |
+| [🌐 Portfolio](https://github.com/aryan-agrawal88/Aryan-s-Portfolio) | Interactive developer portfolio | React |
+| [🏪 SmallBiz AI](https://github.com/aryan-agrawal88/SmallBiz-AI) | AI assistant for small business owners | Python · Gen AI |
+| [💬 AIChat](https://github.com/aryan-agrawal88/AIChat) | Conversational AI chat application | LLMs |
+| [☁️ CloudFire](https://github.com/aryan-agrawal88/CloudFire) | Cloud-based web project | Web |
+| [🤝 SkillShare](https://github.com/aryan-agrawal88/skill-share) | Platform for sharing and learning skills | Web |
+| [📦 Order Tracking](https://github.com/aryan-agrawal88/Order_Traking_System) | Real-time order tracking, built at a hackathon | TypeScript |
+| [📝 Meeting Summariser](https://github.com/aryan-agrawal88/Instant_Meeting_Summariser) | Instant summaries of meeting content | HTML · JS |
+| [🎁 Gifted Moments](https://github.com/aryan-agrawal88/GiftShop-Website) | Responsive gift store website | HTML · CSS · JS |
 
 ---
 
@@ -130,13 +130,13 @@ aryan = Developer(
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&count_private=true&border_radius=12" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=aryan-agrawal88&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&count_private=true&border_radius=12" height="165"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=12" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-agrawal88&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=12" height="165"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=12" width="500"/>
+<img src="https://streak-stats.demolab.com/?user=aryan-agrawal88&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=12" width="500"/>
 
 </div>
 
@@ -175,10 +175,10 @@ aryan = Developer(
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryanbindal89)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryan-agrawal88)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+)](https://www.linkedin.com/in/aryan-agrawal-51533b266)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanbindal86@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/aryanbindal89/Aryan-s-Portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/aryan-agrawal88/Aryan-s-Portfolio)
 
 <br/>
 
